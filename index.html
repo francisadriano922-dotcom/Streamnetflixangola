@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StreamAO – Subscrições Netflix em Angola</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a href="#inicio" class="logo">STREAM<span>AO</span></a>
+  <button class="burger" id="burger" aria-label="Abrir menu">☰</button>
+  <nav><ul id="menu">
+   <li><a href="#inicio" data-p="inicio">Início</a></li>
+   <li><a href="#servicos" data-p="servicos">Serviços</a></li>
+   <li><a href="#teste" data-p="teste">Teste Grátis</a></li>
+   <li><a href="#sobre" data-p="sobre">Sobre Nós</a></li>
+   <li><a href="#depoimentos" data-p="depoimentos">Depoimentos</a></li>
+   <li><a href="#pagamento" data-p="pagamento">Pagamento</a></li>
+   <li><a href="#pedido" data-p="pedido" class="cta">Fazer Pedido</a></li>
+  </ul></nav>
+ </div>
+</header>
+
+<main>
+<!-- INÍCIO -->
+<div class="page" id="inicio">
+ <section class="hero"><div class="wrap">
+  <span class="badge">ENTREGA EM 5 A 10 MINUTOS</span>
+  <h1>A tua Netflix ativa, sem complicações.</h1>
+  <p>Subscrições Netflix para todo o território angolano, a partir de <b>2.000 AOA</b>. Preenches o formulário, uma pessoa real valida o teu pedido e recebes o acesso em minutos.</p>
+  <p><a href="#pedido" class="btn">Comprar agora</a><a href="#servicos" class="btn ghost">Ver planos</a><a href="#teste" class="btn ghost">🎁 Teste grátis de 30 min</a></p>
+ </div></section>
+ <div class="strip"><div class="wrap stats">
+  <div><b>+200</b>subscrições entregues</div>
+  <div><b>5–10 min</b>tempo de entrega</div>
+  <div><b>2.000 AOA</b>preço inicial</div>
+  <div><b>100%</b>atendimento humano</div>
+ </div></div>
+ <section class="blk"><div class="wrap">
+  <h2 class="title">Como funciona</h2>
+  <p class="sub">Sem robôs e sem esperas. Do pedido ao ecrã em poucos passos.</p>
+  <div class="grid steps">
+   <div class="card step"><h3>Preenche o formulário</h3><p>Diz-nos o teu nome, contacto e o plano que pretendes.</p></div>
+   <div class="card step"><h3>Validação humana</h3><p>Uma pessoa real da nossa equipa contacta-te para confirmar o pedido.</p></div>
+   <div class="card step"><h3>Pagamento seguro</h3><p>Combinas a forma de pagamento diretamente com o nosso atendente.</p></div>
+   <div class="card step"><h3>Acesso entregue</h3><p>Recebes o teu acesso Netflix em 5 a 10 minutos após a validação.</p></div>
+  </div>
+ </div></section>
+ <section class="blk" style="padding-top:0"><div class="wrap">
+  <h2 class="title">Quem já comprou</h2><p class="sub">Clientes de várias províncias de Angola.</p>
+  <div class="grid" id="homeQuotes"></div>
+ </div></section>
+ <section class="blk" style="padding-top:0"><div class="wrap"><h2 class="title">Muito para assistir</h2><p class="sub">Séries, animes, doramas, filmes e muito mais, num só lugar.</p><div class="cat" id="cat"></div></div></section>
+ <div class="cta-band"><h2>Pronto para ver o que quiseres?</h2><p>Faz o teu pedido agora e começa a ver hoje.</p><a href="#pedido" class="btn">Ir para o formulário</a></div>
+</div>
+
+<!-- SERVIÇOS -->
+<div class="page" id="servicos">
+ <div class="pagehead"><div class="wrap"><h1>Os nossos serviços</h1><p>Escolhe o plano ideal. Todos com entrega em 5 a 10 minutos.</p></div></div>
+ <section class="blk"><div class="wrap">
+  <div class="grid">
+   <div class="card plan"><h3>Básico</h3><div class="price">2.000 <small>AOA / mês</small></div>
+    <ul><li>1 ecrã partilhado</li><li>Qualidade HD</li><li>Suporte por pessoa real</li></ul>
+    <button class="btn red" data-plan="Básico – 2.000 AOA">Pedir Básico</button></div>
+   <div class="card plan hot"><span class="tag">MAIS PROCURADO</span><h3>Standard</h3><div class="price">4.000 <small>AOA / mês</small></div>
+    <ul><li>1 ecrã privado</li><li>Full HD</li><li>Suporte prioritário</li></ul>
+    <button class="btn" data-plan="Standard – 4.000 AOA">Pedir Standard</button></div>
+   <div class="card plan"><h3>Premium</h3><div class="price">5.000 <small>AOA / mês</small></div>
+    <ul><li>2 ecrãs privados</li><li>Ultra HD 4K</li><li>Suporte prioritário</li></ul>
+    <button class="btn red" data-plan="Premium – 5.000 AOA">Pedir Premium</button></div>
+  </div>
+  <h2 class="title" style="margin-top:64px">Porquê escolher-nos</h2>
+  <div class="grid" style="margin-top:28px">
+   <div class="card"><div class="ico">⚡</div><h3>Entrega rápida</h3><p>Depois da validação, o acesso chega em 5 a 10 minutos.</p></div>
+   <div class="card"><div class="ico">🧑‍💼</div><h3>Pessoa real</h3><p>Todo o processo é acompanhado por um atendente humano.</p></div>
+   <div class="card"><div class="ico">🇦🇴</div><h3>Todo o país</h3><p>Atendemos clientes de Luanda, Benguela, Huambo e restantes províncias.</p></div>
+   <div class="card"><div class="ico">💬</div><h3>Suporte contínuo</h3><p>Tens algum problema com o acesso? Falamos contigo e resolvemos.</p></div>
+  </div>
+ </div></section>
+ <div class="cta-band"><h2>Escolheste o plano?</h2><a href="#pedido" class="btn">Preencher formulário</a></div>
+</div>
+
+<!-- SOBRE -->
+<div class="page" id="sobre">
+ <div class="pagehead"><div class="wrap"><h1>Sobre nós</h1><p>Anos de experiência a levar entretenimento a Angola.</p></div></div>
+ <section class="blk"><div class="wrap" style="max-width:820px">
+  <h2 class="title" style="text-align:left">A nossa história</h2>
+  <p>A StreamAO está há anos no mercado angolano e especializou-se em tornar o acesso à Netflix simples, rápido e acessível. Começámos com poucos clientes e, hoje, já entregámos <b>mais de 200 subscrições</b> a pessoas em todo o país.</p>
+  <p>O nosso diferencial é claro: aqui não há compra automática nem processos confusos. Cada pedido passa por uma <b>pessoa real</b> que valida os teus dados, esclarece dúvidas e entrega o acesso em 5 a 10 minutos.</p>
+  <div class="grid" style="margin:34px 0">
+   <div class="card"><h3>Missão</h3><p>Entregar entretenimento de qualidade a preços justos, com confiança.</p></div>
+   <div class="card"><h3>Visão</h3><p>Ser a referência em serviços de streaming em Angola.</p></div>
+   <div class="card"><h3>Valores</h3><p>Transparência, rapidez e atendimento humano.</p></div>
+  </div>
+  <p style="text-align:center"><a href="#pedido" class="btn red">Faz o teu pedido</a></p>
+ </div></section>
+</div>
+
+<!-- DEPOIMENTOS -->
+<div class="page" id="depoimentos">
+ <div class="pagehead"><div class="wrap"><h1>Depoimentos</h1><p>O que dizem os clientes que já receberam a sua Netflix.</p></div></div>
+ <section class="blk"><div class="wrap"><div class="grid" id="allQuotes"></div></div></section>
+ <div class="cta-band"><h2>Junta-te a mais de 200 clientes</h2><a href="#pedido" class="btn">Quero a minha Netflix</a></div>
+</div>
+
+<!-- PEDIDO -->
+<div class="page" id="pedido">
+ <div class="pagehead"><div class="wrap"><h1>Faz o teu pedido</h1><p>Preenche o formulário e uma pessoa real vai contactar-te.</p></div></div>
+ <section class="blk"><div class="wrap">
+  <form id="f" novalidate>
+   <label for="nome">Nome completo</label><input id="nome" autocomplete="name"><div class="err" id="e-nome"></div>
+   <label for="tel">Telefone / WhatsApp</label><input id="tel" type="tel" placeholder="9XX XXX XXX" autocomplete="tel"><div class="err" id="e-tel"></div>
+   <label for="prov">Província</label>
+   <select id="prov"><option value="">Seleciona…</option><option>Luanda</option><option>Benguela</option><option>Huambo</option><option>Huíla</option><option>Cabinda</option><option>Malanje</option><option>Uíge</option><option>Outra</option></select><div class="err" id="e-prov"></div>
+   <label for="plano">Plano pretendido</label>
+   <select id="plano"><option value="">Seleciona…</option><option>Básico – 2.000 AOA</option><option>Standard – 4.000 AOA</option><option>Premium – 5.000 AOA</option></select><div class="err" id="e-plano"></div>
+   <label for="equip">📺 Equipamento que vais usar</label>
+   <select id="equip"><option value="">Seleciona…</option><option>Telemóvel</option><option>Computador</option><option>Smart TV</option><option>Tablet</option></select><div class="err" id="e-equip"></div>
+   <label for="msg">Mensagem (opcional)</label><textarea id="msg" rows="3"></textarea>
+   <p style="margin:18px 0 0"><button class="btn red" type="submit" style="width:100%">Enviar pedido</button></p>
+   <div class="ok" id="ok">✅ Pedido validado! A abrir o WhatsApp para falares com um atendente. Entrega em 5 a 10 minutos após a confirmação.</div>
+  </form>
+ </div></section>
+</div>
+<!-- TESTE -->
+<div class="page" id="teste">
+ <div class="pagehead"><div class="wrap"><h1>🎁 Teste grátis de 30 minutos</h1><p>Receba seu teste gratuito por 30 minutos e veja como funciona o serviço antes de comprar.</p></div></div>
+ <section class="blk"><div class="wrap">
+  <div class="grid" style="margin-bottom:40px">
+   <div class="card"><div class="ico">⏱️</div><h3>30 minutos grátis</h3><p>Experimenta a Netflix sem pagar nada.</p></div>
+   <div class="card"><div class="ico">🙌</div><h3>Sem compromisso</h3><p>Se gostares, escolhes um plano. Se não, tudo bem.</p></div>
+   <div class="card"><div class="ico">🧑‍💼</div><h3>Pessoa real</h3><p>Um atendente acompanha-te do pedido ao acesso.</p></div>
+   <div class="card"><div class="ico">📺</div><h3>No teu equipamento</h3><p>Telemóvel, computador ou Smart TV.</p></div>
+  </div>
+  <form id="ft" novalidate>
+   <h3 style="color:var(--red)">Pede o teu teste grátis</h3>
+   <label for="tn">Nome completo</label><input id="tn" autocomplete="name"><div class="err" id="e-tn"></div>
+   <label for="tt">Telefone / WhatsApp</label><input id="tt" type="tel" placeholder="9XX XXX XXX" autocomplete="tel"><div class="err" id="e-tt"></div>
+   <label for="tp">Província</label>
+   <select id="tp"><option value="">Seleciona…</option><option>Luanda</option><option>Benguela</option><option>Huambo</option><option>Huíla</option><option>Cabinda</option><option>Malanje</option><option>Uíge</option><option>Outra</option></select><div class="err" id="e-tp"></div>
+   <label for="te">📺 Em que equipamento vais ver?</label>
+   <select id="te"><option value="">Seleciona…</option><option>Telemóvel</option><option>Computador</option><option>Smart TV</option><option>Tablet</option></select><div class="err" id="e-te"></div>
+   <p style="margin:18px 0 0"><button class="btn red" type="submit" style="width:100%">Quero o meu teste grátis</button></p>
+   <div class="ok" id="tok">✅ Pedido de teste recebido! Clica no botão abaixo para falares com um atendente no WhatsApp e receberes o teu teste de 30 minutos.<p style="margin:12px 0 0"><a id="twa" class="btn" target="_blank" rel="noopener" href="#">Abrir WhatsApp</a></p></div>
+  </form>
+ </div></section>
+</div>
+
+<!-- PAGAMENTO -->
+<div class="page" id="pagamento">
+ <div class="pagehead"><div class="wrap"><h1>Métodos de pagamento</h1><p>Paga por transferência bancária e envia o comprovativo no WhatsApp.</p></div></div>
+ <section class="blk"><div class="wrap" style="max-width:780px">
+  <div class="card" id="sum"></div>
+  <div style="background:var(--surface);border:2px solid var(--red);border-left-width:8px;border-radius:10px;padding:16px 18px;margin:24px 0 0">🚨 <b>Atenção:</b> só aceitamos pagamento por transferência <b>do mesmo banco</b> (BAI, Atlântico ou BFA). Se o teu banco for diferente, escolhe outra forma de pagamento: <b>Multicaixa (referência)</b> ou <b>Multicaixa Express</b>.</div>
+  <div class="grid" style="margin:24px 0">
+   <div class="card"><h3>🏦 Banco BAI</h3><p>Titular: Adriano Diogo Francisco</p><div class="iban">0040.0000.7790.9734.1011.5</div><button class="cp" data-l="Copiar IBAN" data-t="004000007790973410115">Copiar IBAN</button></div>
+   <div class="card"><h3>🏦 Banco Atlântico</h3><p>Titular: Adriano Diogo Francisco</p><div class="iban">0055.0000.5758.5636.1017.7</div><button class="cp" data-l="Copiar IBAN" data-t="005500005758563610177">Copiar IBAN</button></div>
+   <div class="card"><h3>🏦 Banco BFA</h3><p>Titular: Adriano Diogo Francisco</p><div class="iban">0006.0000.3902.2221.3018.9</div><button class="cp" data-l="Copiar IBAN" data-t="000600003902222130189">Copiar IBAN</button></div>
+   <div class="card"><h3>💳 Multicaixa</h3><p>Pagamento por referência</p><div class="iban">Entidade: 10116<br>Referência: 938 634 792</div><button class="cp" data-l="Copiar referência" data-t="938634792">Copiar referência</button></div>
+   <div class="card"><h3>📱 Multicaixa Express</h3><p>Transferência para o número</p><div class="iban">938 634 792</div><button class="cp" data-l="Copiar número" data-t="938634792">Copiar número</button></div>
+  </div>
+  <div class="ok" style="display:block">⚠️ Depois de efetuares o pagamento, envia o comprovativo no nosso WhatsApp <b>+244 938 634 792</b> para validarmos e entregarmos o teu acesso em 5 a 10 minutos.</div>
+  <p style="text-align:center;margin-top:22px"><a id="wa" class="btn red" target="_blank" rel="noopener" href="#">Enviar comprovativo no WhatsApp</a></p>
+ </div></section>
+</div>
+</main>
+
+<footer><div class="wrap">
+ <div class="fgrid">
+  <div><a href="#inicio" class="logo">STREAM<span>AO</span></a><p>Subscrições Netflix com atendimento humano em toda Angola.</p></div>
+  <div><h4>Menu</h4><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#teste">Teste Grátis</a><a href="#sobre">Sobre Nós</a><a href="#depoimentos">Depoimentos</a><a href="#pagamento">Pagamento</a><a href="#pedido">Fazer Pedido</a></div>
+  <div><h4>Contacto</h4><span>📍 Luanda, Angola</span><br><span>💬 WhatsApp: +244 938 634 792</span><br><span>🕘 Todos os dias, 8h–22h</span></div>
+ </div>
+ <div class="copy">© <span id="yr"></span> StreamAO. Todos os direitos reservados. Não somos afiliados à Netflix, Inc.</div>
+</div></footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
